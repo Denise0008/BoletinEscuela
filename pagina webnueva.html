@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mis Gustos Personales</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #cce7ff;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #005b99;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #007acc;
+    }
+
+    nav ol {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      margin: 0;
+      padding: 10px 0;
+    }
+
+    nav li {
+      margin: 0 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    section {
+      display: none;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      color: #005b99;
+    }
+
+    img {
+      width: 220px;
+      border-radius: 12px;
+      margin-top: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    ol, ul {
+      font-size: 18px;
+      margin-bottom: 20px;
+      padding-left: 25px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌟 Mis Gustos Personales</h1>
+  </header>
+
+  <nav>
+    <ol>
+      <li><a href="#" onclick="mostrarSeccion('comidas')">Comidas Favoritas</a></li>
+      <li><a href="#" onclick="mostrarSeccion('hobbies')">Mis Hobbies</a></li>
+      <li><a href="#" onclick="mostrarSeccion('asignaturas')">Asignaturas Favoritas</a></li>
+    </ol>
+  </nav>
+
+  <div class="container">
+
+    <section id="comidas" class="active">
+      <h2>🍽️ Mis 3 comidas favoritas</h2>
+      <ol>
+        <li>
+          Papitas fritas con nuggets<br>
+          
+        </li>
+        <li>
+          Sushi<br>
+          
+        </li>
+        <li>
+          Hamburguesa de pollo<br>
+          
+        </li>
+      </ol>
+    </section>
+
+    <section id="hobbies">
+      <h2>🎨 Mis 3 hobbies</h2>
+      <ul>
+        <li>
+          Dibujar<br>
+          
+        </li>
+        <li>
+          Inscribirme en talleres<br>
+         
+        </li>
+        <li>
+          Escuchar música<br>
+          
+        </li>
+      </ul>
+    </section>
+
+    <section id="asignaturas">
+      <h2>📚 Mis asignaturas favoritas</h2>
+      <ul>
+        <li>
+          Español<br>
+         
+          <ul>
+            <li>Ortografía</li>
+            <li>Redacción creativa</li>
+          </ul>
+        </li>
+        <li>
+          Inglés<br>
+         
+          <ul>
+            <li>Conversación</li>
+            <li>Comprensión de lectura</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+  </div>
+
+  <script>
+    function mostrarSeccion(id) {
+      const secciones = document.querySelectorAll('section');
+      secciones.forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>

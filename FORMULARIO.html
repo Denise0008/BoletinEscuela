@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario Juvenil</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #cbe8ff, #e3f2ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    form {
+      background: #ffffff;
+      padding: 30px 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 550px;
+      animation: entrada 1.2s ease;
+    }
+
+    @keyframes entrada {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      text-align: center;
+      color: #005ecb;
+      font-size: 25px;
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #0073e6;
+      margin-top: 0;
+      font-size: 20px;
+      margin-bottom: 25px;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+      color: #004f99;
+      transition: 0.3s;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #bcdffb;
+      background-color: #f3faff;
+      transition: all 0.3s ease-in-out;
+      font-size: 15px;
+    }
+
+    input:focus, select:focus {
+      border-color: #3399ff;
+      background-color: #e6f4ff;
+      outline: none;
+      transform: scale(1.02);
+    }
+
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(to right, #3399ff, #0073e6);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 17px;
+      font-weight: bold;
+      transition: background 0.3s ease-in-out, transform 0.2s;
+    }
+
+    button:hover {
+      background: linear-gradient(to right, #0073e6, #3399ff);
+      transform: scale(1.03);
+    }
+
+    ::placeholder {
+      color: #9ecff8;
+    }
+  </style>
+</head>
+<body>
+
+  <form id="formulario">
+    <h1>🎉 ¡Hola!</h1>
+    <h2>Este es un formulario para conocerte mejor 💬</h2>
+
+    <label for="nombre">👤 Nombre completo:</label>
+    <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+    <label for="edad">🎂 Edad:</label>
+    <input type="number" id="edad" placeholder="Ej. 15" required>
+
+    <label for="genero">⚧️ Género:</label>
+    <select id="genero" required>
+      <option value="">Seleccione...</option>
+      <option value="Femenino">Femenino</option>
+      <option value="Masculino">Masculino</option>
+      <option value="Otro">Otro</option>
+    </select>
+
+    <label for="fechaNacimiento">📅 Fecha de nacimiento:</label>
+    <input type="date" id="fechaNacimiento" required>
+
+    <label for="correo">📧 Correo electrónico:</label>
+    <input type="email" id="correo" placeholder="ejemplo@gmail.com" required>
+
+    <label for="telefono">📞 Teléfono:</label>
+    <input type="tel" id="telefono" placeholder="Ej. 6000-0000" required>
+
+    <label for="centro">🏫 Centro educativo:</label>
+    <input type="text" id="centro" placeholder="Nombre de tu escuela o colegio">
+
+    <label for="grado">📘 Grado/Nivel:</label>
+    <input type="text" id="grado" placeholder="Ej. 10° grado">
+
+    <label for="intereses">🌟 Intereses personales:</label>
+    <input type="text" id="intereses" placeholder="Deportes, arte, robótica, etc.">
+
+    <label for="redes">📱 Redes sociales (Instagram, TikTok, etc):</label>
+    <input type="text" id="redes" placeholder="@usuario123">
+
+    <label for="contactoEmergencia">🧑‍🤝‍🧑 Nombre de contacto de emergencia:</label>
+    <input type="text" id="contactoEmergencia" placeholder="Nombre completo">
+
+    <label for="telefonoEmergencia">📲 Teléfono de emergencia:</label>
+    <input type="tel" id="telefonoEmergencia" placeholder="Ej. 6000-0000">
+
+    <button type="submit">🚀 Enviar</button>
+  </form>
+
+  <script>
+    const form = document.getElementById('formulario');
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const correo = document.getElementById('correo').value;
+      alert("✅ Formulario enviado correctamente a: " + correo);
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>

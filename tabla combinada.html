@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabla Combinada</title>
+  <style>
+    body {
+      background-color: #eef7ff;
+      font-family: Tahoma, sans-serif;
+    }
+    h2 {
+      text-align: center;
+      color: #006699;
+    }
+    table {
+      width: 85%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background: #ffffff;
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+    th, td {
+      border: 1px solid #0077cc;
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background-color: #aee0ff;
+    }
+  </style>
+</head>
+<body>
+  <h2>Tabla de Descuentos</h2>
+  <table>
+    <tr>
+      <th rowspan="2">Producto</th>
+      <th colspan="2">Precios</th>
+      <th rowspan="2">Descuento</th>
+    </tr>
+    <tr>
+      <th>Antes</th>
+      <th>Ahora</th>
+    </tr>
+    <tr><td>Mouse</td><td>$15</td><td>$10</td><td>33%</td></tr>
+    <tr><td>Teclado</td><td>$25</td><td>$18</td><td>28%</td></tr>
+    <tr><td>Audífonos</td><td>$30</td><td>$25</td><td>17%</td></tr>
+    <tr><td>Laptop</td><td>$600</td><td>$550</td><td>8%</td></tr>
+    <tr><td>Monitor</td><td>$200</td><td>$180</td><td>10%</td></tr>
+    <tr><td>Router</td><td>$80</td><td>$70</td><td>13%</td></tr>
+    <tr><td>Impresora</td><td>$150</td><td>$130</td><td>13%</td></tr>
+    <tr><td>Tablet</td><td>$300</td><td>$260</td><td>13%</td></tr>
+  </table>
+</body>
+</html>

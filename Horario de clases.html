@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Horario 11°D - Jornada Matutina 2025</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: #f9f9f9;
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+    }
+    table {
+        border-collapse: collapse;
+        width: 90%;
+        max-width: 900px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        background: white;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    caption {
+        font-size: 2em;
+        font-weight: 700;
+        padding: 15px;
+        background-color: #004080;
+        color: white;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+    }
+    th, td {
+        padding: 10px;
+        text-align: center;
+        border-bottom: 1px solid #ddd;
+        font-weight: 600;
+    }
+    th {
+        background-color: #0066cc;
+        color: white;
+        text-transform: uppercase;
+        font-size: 0.9em;
+    }
+    tbody tr:hover {
+        background-color: #f1faff;
+    }
+    .recreo {
+        background-color: #ffeaa7;
+        font-weight: 700;
+        font-size: 1.1em;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+
+    /* Colores por asignatura */
+    .MAT { background-color: #d1c4e9; } /* morado claro */
+    .FIS { background-color: #bbdefb; } /* azul claro */
+    .REDES { background-color: #b2dfdb; } /* verde agua */
+    .MULTIMEDIA { background-color: #ffccbc; } /* durazno */
+    .ING { background-color: #f8bbd0; } /* rosa */
+    .PROG { background-color: #ffe082; } /* amarillo suave */
+    .ARQUITECTURA { background-color: #c8e6c9; } /* verde claro */
+    .ESP { background-color: #ffecb3; } /* amarillo pastel */
+    .EDUC_FIS { background-color: #f0f4c3; } /* amarillo verdoso */
+    .HIST { background-color: #d7ccc8; } /* marrón claro */
+    .LAB_ING { background-color: #b39ddb; } /* lavanda */
+    .QUIM { background-color: #ffcdd2; } /* rojo claro */
+
+    /* Ajuste especial para "EDUC FIS" que tiene espacio */
+    td.EDUC_FIS {
+        white-space: nowrap;
+    }
+    td.LAB_ING {
+        white-space: nowrap;
+    }
+</style>
+</head>
+<body>
+    <table>
+        <caption>Horario 11°D - Jornada Matutina 2025</caption>
+        <thead>
+            <tr>
+                <th>Hora</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>7:00 - 7:39</td><td class="MAT">MAT</td><td class="FIS">FIS</td><td class="MULTIMEDIA">MULTIMEDIA</td><td class="ING">ING</td><td class="PROG">PROG</td></tr>
+            <tr><td>7:39 - 8:13</td><td class="MAT">MAT</td><td class="REDES">REDES</td><td class="MULTIMEDIA">MULTIMEDIA</td><td class="PROG">PROG</td><td class="PROG">PROG</td></tr>
+            <tr><td>8:13 - 8:47</td><td class="ING">ING</td><td class="REDES">REDES</td><td class="ARQUITECTURA">ARQUITECTURA</td><td class="MAT">MAT</td><td class="PROG">PROG</td></tr>
+            <tr><td colspan="6" class="recreo">Recreo</td></tr>
+            <tr><td>9:21 - 9:55</td><td class="ESP">ESP</td><td class="REDES">REDES</td><td class="ESP">ESP</td><td class="REDES">REDES</td><td class="EDUC_FIS">EDUC FIS</td></tr>
+            <tr><td>9:55 - 10:29</td><td class="ESP">ESP</td><td class="MAT">MAT</td><td class="MAT">MAT</td><td class="ARQUITECTURA">ARQUITECTURA</td><td class="EDUC_FIS">EDUC FIS</td></tr>
+            <tr><td>10:29 - 11:03</td><td class="ARQUITECTURA">ARQUITECTURA</td><td class="HIST">HIST</td><td class="HIST">HIST</td><td class="ESP">ESP</td><td class="HIST">HIST</td></tr>
+            <tr><td>11:03 - 11:37</td><td class="FIS">FIS</td><td class="LAB_ING">LAB ING</td><td class="QUIM">QUIM</td><td class="MULTIMEDIA">MULTIMEDIA</td><td class="ESP">ESP</td></tr>
+            <tr><td>11:37 - 12:11</td><td class="FIS">FIS</td><td class="LAB_ING">LAB ING</td><td class="QUIM">QUIM</td><td class="MULTIMEDIA">MULTIMEDIA</td><td class="ING">ING</td></tr>
+        </tbody>
+    </table>
+</body>
+</html>
